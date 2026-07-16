@@ -88,7 +88,7 @@ const Utils = {
 
     minify: ( css: string ): string => {
 
-      return css.trim ().replace ( /\s*([{}|:;,])\s+/g, '$1' ).replace ( /;}/g, '}' ); // This might be sligthly unsafe
+      return css.trim ().replace ( /\s*([{}|:;,])\s+/g, '$1' ).replace ( /;}/g, '}' ); // This might be slightly unsafe
 
     }
 
